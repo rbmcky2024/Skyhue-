@@ -1,4 +1,15 @@
-# Skyhue Weather
+<p align="center">
+  <img src="docs/icon.png" width="96" alt="Skyhue icon">
+</p>
+
+<h1 align="center">Skyhue Weather</h1>
+
+<p align="center">
+  <img src="docs/screenshots/skyhue-today.jpg" width="200" alt="Today view">
+  <img src="docs/screenshots/skyhue-rain.jpg" width="200" alt="Rain with next-hour alert">
+  <img src="docs/screenshots/skyhue-humidity.jpg" width="200" alt="Humidity detail chart">
+  <img src="docs/screenshots/skyhue-settings.jpg" width="200" alt="Color schemes and settings">
+</p>
 
 A calm, photo-backed weather app for iPhone and Apple Watch, built entirely in SwiftUI.
 
