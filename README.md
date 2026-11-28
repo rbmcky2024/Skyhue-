@@ -60,4 +60,4 @@ See [PRIVACY_POLICY.md](PRIVACY_POLICY.md).
 
 ## Contributing
 
-Issues and pull requests are welcome.
+Issues and pull requests are welcome. If you find a bug or have an idea, open an issue describing it and, for code changes, a pull request against `main`.
